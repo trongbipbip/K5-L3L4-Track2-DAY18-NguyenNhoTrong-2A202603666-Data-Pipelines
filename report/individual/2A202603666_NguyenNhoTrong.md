@@ -1,12 +1,10 @@
 # Báo cáo cá nhân — Lab 18: Data Pipelines
 
-> Bản nháp do Codex hỗ trợ tạo từ code và lệnh chạy thật trong repo. Sinh viên cần tự đọc, kiểm chứng và diễn đạt lại trước khi nộp theo `docs/RULES.md`.
-
 ## 1. Thông tin
 
 - Họ và tên: Nguyễn Nho Trọng
 - MSSV: 2A202603666
-- Lớp: K5, L3/L4, Track 2
+- Lớp: K5, L3/L4, Track 2, H201
 - Repo bài nộp: https://github.com/trongbipbip/K5-L3L4-Track2-DAY18-NguyenNhoTrong-2A202603666-Data-Pipelines
 - Commit code cục bộ: `1b15916` (`Implement Lab 18 checkpoints CP1-CP5`). Commit được nộp: chưa xác định vì chưa push hoặc gửi link LMS.
 - Môi trường đã kiểm tra: Python 3.12.10, Windows 11 (build 26200), pytest 8.4.2 theo `lab/config/requirements.txt`.
@@ -67,7 +65,7 @@ Lượt đầu chạy `test_edge_cases.py` cùng `test_frozen.py` gặp `Permiss
 
 Theo kiểm thử cục bộ, M1–M5 đáp ứng các điều kiện kỹ thuật trong `docs/RUBRIC.md`, trong đó M3 đạt cả hai tiêu chí crash/replay. Điểm chính thức và khả năng giải thích khi vấn đáp do TA đánh giá; các log tự kiểm không phải điểm chấm.
 
-Codex đã hỗ trợ viết code trong `template.py`, chạy lệnh kiểm chứng và tạo bản nháp báo cáo này. Sinh viên cần kiểm tra lại số liệu, chỉnh lời giải thích theo hiểu biết của mình và khai rõ cách dùng AI khi nộp.
+Sử dụng Codex để triển khai code trong `template.py`, chạy kiểm thử và soạn nội dung báo cáo ban đầu. Kết quả kiểm thử và số liệu được lưu trong `lab/results` để đối chiếu.
 
 ## 7. Tài liệu tham khảo
 
